@@ -2,6 +2,8 @@
 
 An original, silent, 12-second vertical animation of a generic **brief → make → check** handoff. Cards activate in sequence, typography rises and reveals, progress bars fill, and curved paths draw between the steps. The visible labels say **AI-LED SYNTHETIC MOTION SAMPLE** and **NO CLIENT WORK**.
 
+See how the motion study relates to the SVG, PNG, and PDF exports in the [technical workflow diagram guide](https://israeldi.github.io/projects/technical-diagram-exports/#see-a-separate-motion-example).
+
 The Python source renders original procedural geometry and text with Pillow, then sends RGB frames to FFmpeg. It uses no external raster artwork, footage, music, voice or likeness.
 
 The included MP4 is **1080 × 1920**, **24 fps**, **288 frames**, **12.000 seconds**, **H.264**, **yuv420p**, with **no audio stream**. The accompanying contact sheet contains eight frames decoded from the actual MP4.
