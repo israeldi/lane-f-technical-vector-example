@@ -10,7 +10,7 @@ The included MP4 is **1080 × 1920**, **24 fps**, **288 frames**, **12.000 secon
 
 ![Eight decoded frames from the original synthetic motion sample](contact-sheet.png)
 
-[Open the MP4 file](https://github.com/israeldi/lane-f-technical-vector-example/raw/refs/heads/main/motion/brief-make-check-synthetic.mp4). GitHub’s file page provides a raw-file link rather than an inline video player. The contact sheet is a static preview; continuous browser playback has not been verified.
+[Watch the 12-second clip with a timed visual transcript](https://israeldi.github.io/products/technical-workflow-motion/). A signed-out browser check on the watch page played the clip to the end at a 390-pixel viewport. [Open the MP4 file](https://github.com/israeldi/lane-f-technical-vector-example/raw/refs/heads/main/motion/brief-make-check-synthetic.mp4). The contact sheet shows selected frames from the same clip.
 
 Files: `create_motion_sample.py`, `brief-make-check-synthetic.mp4`, `contact-sheet.png`, `export-summary.json`, and the complete `LICENSE_DEJAVU.txt` font notice.
 
