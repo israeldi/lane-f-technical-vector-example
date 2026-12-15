@@ -6,6 +6,8 @@ Two original examples document specific technical work: the [static workflow bel
 
 [Inspect the SVG](content-workflow.svg) · [Open the PDF](content-workflow.pdf)
 
+Use the [SVG, PNG, and PDF export preflight](examples/export-preflight/) to check the sample’s drawing bounds, pixel size, PDF crop, and readable labels. [Follow updates in an Atom reader](https://github.com/israeldi/lane-f-technical-vector-example/commits/main/examples/export-preflight.atom).
+
 ### Motion preview
 
 ![Eight frames decoded from the existing 12-second synthetic motion sample](motion/contact-sheet.png)
